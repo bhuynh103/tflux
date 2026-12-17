@@ -10,9 +10,9 @@ from datetime import datetime
 save_config = True
 
 ### Data Paths ###
-sample_WT_dir_path: Path = Path("data/raw/all-data/WT")                 # WT (isolated)
-sample_a_dir_path: Path = Path("data/raw/all-data/Bleb/control")        # control (compared with b), requires 'compare_samples_ab = True' to analyze
-sample_b_dir_path: Path = Path("data/raw/all-data/Bleb/Bleb100uM")   # experimental (compared with a), requires 'compare_samples_ab = True' to analyze
+sample_WT_dir_path: Path = Path("data/raw/temp/WT")                 # WT (isolated)
+sample_a_dir_path: Path = Path("data/raw/temp/Bleb/control")        # control (compared with b), requires 'compare_samples_ab = True' to analyze
+sample_b_dir_path: Path = Path("data/raw/temp/Bleb/Bleb100uM")   # experimental (compared with a), requires 'compare_samples_ab = True' to analyze
 
 ### Logger Settings ###
 LOG_LEVEL = "INFO"          # Choose level of terminal logs, DEBUG is most verbose. [DEBUG, INFO, WARNING, ERROR, CRITICAL]
